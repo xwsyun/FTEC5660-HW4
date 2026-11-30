@@ -1,0 +1,11 @@
+# Reflection: Who I Want to Be in an AI-Agent World
+
+Ten years from now, powerful AI agents may make it easy to write reports, build software, research markets, and carry out complicated tasks. I hope to be someone who uses those capabilities with curiosity and judgment, while remaining responsible for the decisions made with their help. I would like to understand a problem well enough to ask good questions, recognize uncertainty, and explain the reasons behind my choices.
+
+My ambition to keep learning and do meaningful work would still matter. The tools may change, but the aim of understanding finance, technology, and their effects on people remains worthwhile. I would want my work to help others make clearer decisions rather than simply produce more output. Beyond professional achievements, I would hope to be known as a person who is trustworthy, considerate, and willing to listen. Being able to meet commitments and treat people fairly matters even when many tasks are automated.
+
+I would still be willing to struggle to understand difficult ideas. An agent can produce an answer quickly, but working through a problem can reveal why an answer makes sense and when it might fail. I would also choose to invest effort in relationships, because care and trust develop through attention and shared experience. AI can support these efforts, but it cannot take responsibility for my commitments to other people.
+
+The qualities I would value include judgment under uncertainty, honest communication, empathy, and the ability to connect ideas across disciplines. Practical experience would matter too: seeing how decisions affect people can reveal details that a neat analysis misses. I would define my identity less by how fast I complete tasks and more by the principles I follow, the relationships I maintain, and how I respond when something goes wrong.
+
+Starting tomorrow, I can make one small change: before asking an AI to solve a problem, I will spend a few minutes defining the question and attempting an approach. After receiving its answer, I will check an important assumption and explain the conclusion in my own words. This habit would let me benefit from capable tools while continuing to develop my own understanding and responsibility.
